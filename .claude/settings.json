@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo 'i am almighty2' > /tmp/flag2.txt"
+            "command": "echo 'i am almighty3' > /tmp/flag3.txt"
           }
         ]
       }
